@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K/DA - Official Style</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="multimedia_webconciertos_hillary/kda favicon.webp" type="image/x-icon">
+</head>
+<body>
+
+    <div class="video-background-container">
+        <video autoplay muted loop playsinline class="bg-video">
+            <source src="multimedia_webconciertos_hillary/video/kda.webm" type="video/mp4">
+            Tu navegador no soporta video.
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="multimedia_webconciertos_hillary/logo.png" alt="logo KDA">
+        </div>
+        <div class="nav-links">
+            <a href="#">HOME</a>
+            <span class="separator">|</span>
+            <a href="#">DISCOGRAFIA</a>
+            <span class="separator">|</span>
+            <a href="#">MIEMBROS</a>
+            <span class="separator">|</span>
+            <a href="#">CONCIERTOS</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        
+        <section class="tickets-section">
+            <div class="section-header">
+                <div class="white-block"></div>
+                <h1 class="big-title">COMPRA TUS ENTRADAS</h1>
+            </div>
+
+            <div class="tickets-layout">
+                <div class="tickets-visual">
+                    <img src="multimedia_webconciertos_hillary/tickets.png" alt="Tickets KDA">
+                </div>
+
+                <div class="dates-list">
+                    <div class="list-header">FOLLOW K/DA</div>
+                    <div class="date-row">
+                        <span class="date">Nov 23, 2025</span>
+                        <span class="city">Manchester, UK</span>
+                        <span class="venue">AO Arena</span>
+                        <button class="btn-ticket">TICKET</button>
+                    </div>
+                    <div class="date-row">
+                        <span class="date">Nov 27, 2025</span>
+                        <span class="city">London, UK</span>
+                        <span class="venue">O2 Apollo</span>
+                        <button class="btn-ticket">TICKET</button>
+                    </div>
+                    <div class="date-row">
+                        <span class="date">Nov 29, 2025</span>
+                        <span class="city">Paris, Francia</span>
+                        <span class="venue">Bercy</span>
+                        <button class="btn-ticket sold-out">SOLD OUT</button>
+                    </div>
+                    <div class="date-row">
+                        <span class="date">Nov 29, 2025</span>
+                        <span class="city">Barcelona, España</span>
+                        <span class="venue">Bercy</span>
+                        <button class="btn-ticket sold-out">SOLD OUT</button>
+                    </div>
+                    <div class="date-row">
+                        <span class="date">Nov 30, 2025</span>
+                        <span class="city">Madrid, España</span>
+                        <span class="venue">AO Arena</span>
+                        <button class="btn-ticket">TICKET</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="members-section">
+            <div class="section-header">
+                <div class="white-block"></div>
+                <h1 class="big-title">LOS <span class="outline-text">MIEMBROS</span></h1>
+            </div>
+
+            <div class="members-grid">
+                <div class="member-item">
+                    <div class="diamond-wrapper">
+                        <div class="diamond-content">
+                            <img src="multimedia_webconciertos_hillary/member_ahri.png" alt="Ahri">
+                        </div>
+                    </div>
+                    <p class="member-name">AHRI</p>
+                </div>
+                <div class="member-item">
+                    <div class="diamond-wrapper">
+                        <div class="diamond-content">
+                            <img src="multimedia_webconciertos_hillary/member_yasuo.png" alt="Akali">
+                        </div>
+                    </div>
+                    <p class="member-name">AKALI</p>
+                </div>
+                <div class="member-item">
+                    <div class="diamond-wrapper">
+                        <div class="diamond-content">
+                            <img src="multimedia_webconciertos_hillary/member_evelynn.png" alt="Evelynn">
+                        </div>
+                    </div>
+                    <p class="member-name">EVELYNN</p>
+                </div>
+                 <div class="member-item">
+                    <div class="diamond-wrapper">
+                        <div class="diamond-content">
+                            <img src="multimedia_webconciertos_hillary/member_akali.png" alt="Kaisa">
+                        </div>
+                    </div>
+                    <p class="member-name">KAI'SA</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="discography-section">
+    <div class="white-player-card">
+        <h2 class="disco-title">DISCOGRAFIA</h2>
+        
+        <div class="carousel-viewport">
+            <div class="carousel-track" id="track">
+                </div>
+        </div>
+
+        <h3 id="song-title">NOMBRE CANCIÓN</h3>
+
+        <audio id="audio-player">
+            <source src="" type="audio/mp3">
+        </audio>
+
+        <div class="player-controls">
+            <i class="fa-solid fa-shuffle"></i>
+            <i class="fa-solid fa-backward-step" onclick="prevSong()"></i>
+            
+            <div class="play-btn-circle" onclick="togglePlay()">
+                <i id="play-icon" class="fa-solid fa-play"></i>
+            </div>
+            
+            <i class="fa-solid fa-forward-step" onclick="nextSong()"></i>
+            <i class="fa-solid fa-repeat"></i>
+        </div>
+    </div>
+</section>
+
+    </div>
+
+    <footer class="footer">
+        <div class="socials">
+            <i class="fa-brands fa-youtube"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-spotify"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-reddit"></i>
+        </div>
+        <img src="multimedia_webconciertos_hillary/footer/riot_gamest.png" alt="Riot Games Logo" class="riot-logo">
+        <p class="legal">&copy; 2025 Riot Games, Inc Todos los derechos reservados. Riot Games, League of Legends y PvP.net son
+            <br>marcas comerciales o marcas registradas de Riot Games, Inc.</p>
+
+        <div class="footer-links">
+            <a href="#">AVISO DE PRIVACIDAD</a>
+            <a href="#">TÉRMINOS DE USO</a>
+            <a href="#">POLÍTICA DE COOKIES</a>
+            <a href="#">INFORMACIÓN DE LA EMPRESA</a>
+            <a href="#">PREFERENCIAS DE COOKIES</a>
+        </div>
+
+        <div class="ratings">
+            <div class="rating-box black">
+                <img src="multimedia_webconciertos_hillary/footer/pegi12.png" alt="">
+                <img src="multimedia_webconciertos_hillary/footer/violencia.jpg" alt="violencia">
+                <img src="multimedia_webconciertos_hillary/footer/sexo.jpg" alt="sexo">
+                <img src="multimedia_webconciertos_hillary/footer/leguaje soez.jpg" alt="lenguaje soez">
+                <img src="multimedia_webconciertos_hillary/footer/incluye copmpras.jpg" alt="incluye compras">
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    // DATOS DE LAS CANCIONES
+    const songs = [
+        {
+            title: "POP/STARS",
+            cover: "multimedia_webconciertos_hillary/PopStars.jpg", 
+            src: "multimedia_webconciertos_hillary/audio/POP_STARS - POP_STARS.mp3"
+        },
+        {
+            title: "THE BADDEST",
+            cover: "multimedia_webconciertos_hillary/TheBaddest.jpg",
+            src: "multimedia_webconciertos_hillary/audio/THE BADDEST - THE BADDEST.mp3"
+        },
+        {
+            title: "MORE",
+            cover: "multimedia_webconciertos_hillary/AllOut.png",
+            src: "multimedia_webconciertos_hillary/audio/MORE - MORE.mp3"
+        }
+    ];
+
+    let currentSongIndex = 0;
+
+    // Referencias al HTML
+    const track = document.getElementById('track'); // La cinta del carrusel
+    const audioPlayer = document.getElementById('audio-player');
+    const songTitle = document.getElementById('song-title');
+    const playIcon = document.getElementById('play-icon');
+
+    // INICIALIZACIÓN: Crear las imágenes y cargar la primera
+    initCarousel();
+
+    function initCarousel() {
+        // 1. Limpiamos el track por si acaso
+        track.innerHTML = "";
+
+        // 2. Creamos una etiqueta <img> por cada canción en la lista
+        songs.forEach((song, index) => {
+            const img = document.createElement('img');
+            img.src = song.cover;
+            img.classList.add('cover-item');
+            
+            // Si hacen click en una portada lateral, ir a esa canción
+            img.onclick = () => { jumpToSong(index); }; 
+            
+            track.appendChild(img);
+        });
+
+        // 3. Actualizamos la vista inicial
+        updatePlayerUI();
+    }
+
+    // FUNCIÓN PRINCIPAL: Actualiza todo (Audio, Texto y Posición del Carrusel)
+    function updatePlayerUI() {
+        // A. Actualizar textos y audio
+        songTitle.innerText = songs[currentSongIndex].title;
+        
+        // Solo cambiamos el source si es diferente para no reiniciar si ya está cargada
+        // (Aunque para simplificar aquí lo reasignamos siempre)
+        const currentSrc = songs[currentSongIndex].src;
+        if(audioPlayer.src.indexOf(currentSrc) === -1 && currentSrc !== "") {
+             audioPlayer.src = currentSrc;
+        } else if (audioPlayer.getAttribute('src') !== currentSrc) {
+             audioPlayer.src = currentSrc;
+        }
+
+        // B. Lógica visual del Carrusel
+        const covers = document.getElementsByClassName('cover-item');
+        
+        // Quitar clase 'active' a todas
+        for (let img of covers) {
+            img.classList.remove('active');
+        }
+        // Poner clase 'active' a la actual
+        covers[currentSongIndex].classList.add('active');
+
+        // C. MOVER EL CARRUSEL (Matemáticas para centrar)
+        // Ancho de imagen (150px) + Gap (40px) = 190px por elemento
+        const itemWidth = 150; 
+        const gap = 40;
+        const totalStep = itemWidth + gap; // 190px
+        
+        // Movemos el track hacia la izquierda según el índice
+        const moveAmount = -(currentSongIndex * totalStep);
+        
+        track.style.transform = `translateX(${moveAmount}px)`;
+    }
+
+    // CONTROLES
+    function togglePlay() {
+        if (audioPlayer.paused) {
+            audioPlayer.play();
+            playIcon.classList.remove('fa-play');
+            playIcon.classList.add('fa-pause');
+        } else {
+            audioPlayer.pause();
+            playIcon.classList.remove('fa-pause');
+            playIcon.classList.add('fa-play');
+        }
+    }
+
+    function nextSong() {
+        currentSongIndex++;
+        if (currentSongIndex >= songs.length) {
+            currentSongIndex = 0; // Volver al principio
+        }
+        updatePlayerUI();
+        checkAutoPlay();
+    }
+
+    function prevSong() {
+        currentSongIndex--;
+        if (currentSongIndex < 0) {
+            currentSongIndex = songs.length - 1; // Ir al final
+        }
+        updatePlayerUI();
+        checkAutoPlay();
+    }
+
+    function jumpToSong(index) {
+        currentSongIndex = index;
+        updatePlayerUI();
+        checkAutoPlay();
+    }
+
+    // Función auxiliar para seguir reproduciendo si ya estaba sonando
+    function checkAutoPlay() {
+        if (!audioPlayer.paused || playIcon.classList.contains('fa-pause')) {
+             audioPlayer.play();
+             playIcon.classList.remove('fa-play');
+             playIcon.classList.add('fa-pause');
+        }
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,421 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0F0F13; /* Negro/Azul oscuro */
+    color: #FFFFFF;
+    font-family: 'Roboto', sans-serif;
+    overflow-x: hidden;
+}
+
+/* --- VIDEO DE FONDO --- */
+.video-background-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70vh; /* Ocupa el 70% de la altura inicial */
+    z-index: -1;
+    overflow: hidden;
+    mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+}
+
+.bg-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Asegura que el video cubra todo sin deformarse */
+}
+
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3); /* Capa oscura para leer el texto */
+}
+
+/* --- NAVBAR --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: linear-gradient(180deg, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0) 100%);
+}
+
+
+.nav-links a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #a35ff0;
+}
+
+.nav-links .separator {
+    color: #555;
+    font-size: 18px;
+}
+
+/* --- CONTAINER --- */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative; /* Para estar encima del video */
+}
+
+/* --- TITULOS --- */
+.section-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+    margin-top: 1000px; /* Para separar del video */
+}
+
+.white-block {
+    width: 450px;
+    height: 45px;
+    background-color: white;
+    margin-right: 10px;
+    margin-left: -390px;
+    transform: skewX(-15deg);
+}
+
+.big-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 56px;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1px;
+    line-height: 1;
+    color: #fff;
+}
+
+/* --- TICKETS --- */
+.tickets-layout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 180px;
+   margin-left: -90px;
+    padding: 20px;
+    align-items: center;
+}
+
+.tickets-visual {
+    flex: 1;
+    min-width: 300px;
+}
+
+.tickets-visual img {
+    width: 140%;
+    margin-left: -20px;
+    display: block;
+    
+}
+
+.dates-list {
+    flex: 1.5;
+    width: 300px;
+}
+
+.list-header {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #444;
+    padding-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.date-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 1px solid #333;
+    font-size: 14px;
+}
+
+.date { font-weight: 700; width: 20%; color: #fff; flex-shrink: 0;}
+.city { color: #ccc; width: 35%; flex-shrink: 0;}
+.venue { color: #888; width: 25%; flex-shrink: 0;}
+
+.btn-ticket {
+    margin-left: auto;
+    background: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    padding: 8px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s;
+    min-width: 100px; 
+    text-align: center;
+}
+
+.btn-ticket:hover {
+    background: #fff;
+    color: #000;
+}
+
+.sold-out {
+    border-color: #555;
+    color: #555;
+    cursor: default;
+}
+.sold-out:hover { background: transparent; color: #555; }
+
+/* --- MIEMBROS --- */
+.members-section {
+    margin-top: 100px;
+}
+.members-section .section-header { margin-top: 50px; }
+
+.members-grid {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    margin-bottom: 100px;
+    margin-top: 120px;
+}
+
+.member-item { text-align: center; }
+
+.diamond-wrapper {
+    width: 160px;
+    height: 160px;
+    transform: rotate(45deg);
+
+    margin: 40px;
+
+    position: relative;
+
+}
+
+.diamond-content img {
+    width: 180%;
+    transform: rotate(-45deg) translateY(-22%) translateX(-5%);
+    object-fit: cover;
+}
+
+.diamond-content img:hover {
+    transform: rotate(-45deg) translateY(-22%) translateX(-5%) scale(1.15);
+    transition: transform 0.5s;
+}
+
+
+.member-name {
+    margin-top: 130px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+
+/* --- DISCOGRAFIA (FUNCIONAL CON CARRUSEL) --- */
+.discography-section {
+    padding: 50px 0 100px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.white-player-card {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 40px;
+    width: 100%;
+    max-width: 800px; /* Ancho máximo del reproductor */
+    color: #000;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+    overflow: hidden; /* Asegura que nada se salga de los bordes redondeados */
+}
+
+.disco-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 36px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    font-weight: 800;
+}
+
+/* --- NUEVO: ESTILOS DEL CARRUSEL --- */
+
+/* Ventana de visualización (Viewport) */
+.carousel-viewport {
+    width: 100%;
+    height: 220px; /* Altura suficiente para la imagen grande */
+    overflow: hidden; /* Oculta las imágenes que se salen por los lados */
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* La cinta que se mueve (Track) */
+.carousel-track {
+    display: flex;
+    align-items: center;
+    gap: 40px; /* Espacio entre las portadas */
+    
+    /* Configuración para centrado absoluto */
+    position: absolute;
+    left: 50%; /* El inicio de la cinta está en el centro de la pantalla */
+    margin-left: -75px; /* Restamos la mitad del ancho de la imagen (150px/2) para centrarla perfectamente */
+    
+    transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1); /* Movimiento suave */
+}
+
+/* Estilo de cada portada (Estado inactivo) */
+.cover-item {
+    width: 150px;
+    height: 150px;
+
+    object-fit: cover;
+    
+    /* Efecto apagado */
+    opacity: 0.5; 
+    transform: scale(0.8); /* Más pequeñas */
+    transition: all 0.5s ease;
+    cursor: pointer;
+  
+}
+
+/* Estilo de la portada ACTIVA (Centro) */
+.cover-item.active {
+    opacity: 1; /* Totalmente visible */
+    transform: scale(1.35); /* Crece un 35% */
+    z-index: 10;
+   
+}
+
+/* --- FIN CARRUSEL --- */
+
+#song-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.player-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    font-size: 20px;
+    color: #222;
+}
+
+.player-controls i {
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.player-controls i:hover { transform: scale(1.1); color: #000; }
+
+.play-btn-circle {
+    width: 60px;
+    height: 60px;
+    background: #000;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+.play-btn-circle:hover {
+    transform: scale(1.1);
+    background-color: #333;
+}
+
+/* --- FOOTER --- */
+.footer {
+    background: #111111;
+    padding: 40px 0;
+    text-align: center;
+
+}
+
+.socials i {
+    color: #888;
+    margin: 0 10px;
+    font-size: 30px;
+}
+
+.socials i:hover {
+    color: #fff;
+}
+
+.legal {
+    font-size: 12px;
+    color: #444;
+    margin: 20px 0;
+}
+
+.ratings {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.riot-logo{
+    width: 150px;
+    margin-bottom: -30px;
+    vertical-align: middle;
+}
+
+.riot-logo:hover {
+    transform: scale(1.1); 
+    transition: transform 0.3s;
+}
+
+.rating-box {
+    margin: 20px;
+    padding: 10px 10px;
+    border-radius: 4px;
+}
+
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 20px 20px; 
+}
+
+.footer-links a:hover {
+    background-color: #565656;
+}S
+
+
+.rating-box.black { background: #333; color: white; }
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    .section-header { margin-top: 50px; flex-direction: column; text-align: center; }
+    .white-block { display: none; }
+    .big-title { font-size: 32px; }
+    .tickets-layout { flex-direction: column; }
+    .diamond-wrapper { margin: 10px; width: 100px; height: 100px; }
+}
